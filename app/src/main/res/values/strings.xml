@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FEEDS</string>
+    <string name="app_bar_title">Welcome!</string>
+    <string name="login_title">Welcome to feeds app!</string>
+
+    <string name="login_btn">Sign In</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="submit">Submit</string>
+    <string name="error_email">Enter a valid email address</string>
+    <string name="error_password">Password must be 8 to 15 characters</string>
+
+    <string name="tab_posts">FEEDS</string>
+    <string name="tab_favorites">FAVOURITES</string>
+    <string name="log_out">Log out</string>
+    <string name="empty_posts">No feeds yet. Connect to the internet and pull down to refresh.</string>
+    <string name="empty_favorites">No favorites yet. Tap a post to add it here, and swipe it away to remove it.</string>
+    <string name="refresh_failed">Couldn\'t load the latest posts</string>
+    <string name="retry">Retry</string>
+    <string name="favorite_removed">Removed from favorites</string>
+    <string name="undo">Undo</string>
+    <string name="is_favorite">Favorite</string>
+    <string name="is_not_favorite">Not a favorite</string>
+</resources>
